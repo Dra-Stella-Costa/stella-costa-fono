@@ -1,5 +1,5 @@
 import OndaDeVoz from "@/components/OndaDeVoz";
-import { crfaLabel, PROFESSIONAL_NAME } from "@/lib/site";
+import { PROFESSIONAL_NAME } from "@/lib/site";
 
 export default function Sobre() {
   return (
@@ -25,11 +25,10 @@ export default function Sobre() {
           </p>
         </div>
 
-        <dl className="grid gap-4 sm:grid-cols-3">
+        <dl className="grid gap-4 sm:grid-cols-2">
           {[
             { termo: "Graduação", desc: "Fonoaudiologia — USP Ribeirão Preto" },
             { termo: "Pós-graduação", desc: "Distúrbios de Fala e Linguagem" },
-            { termo: "Registro profissional", desc: crfaLabel() },
           ].map(({ termo, desc }) => (
             <div key={termo} className="rounded-2xl border border-areia bg-creme p-4">
               <dt className="text-eyebrow font-bold uppercase tracking-[0.14em] text-coral-500">

@@ -11,6 +11,7 @@ export const WHATSAPP_NUMBER =
   process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "5567993112092";
 
 // Registro profissional da Stella (CRFa 5ª Região) — recebido em 2026-10-14.
+// Não exibido no site por decisão do Leonardo (2026-12-15): Sobre e rodapé não o usam.
 export const CRFA_NUMBER: string | null = "5-10320-6";
 
 export const CITY = "São Gabriel do Oeste/MS";
@@ -39,11 +40,6 @@ export const ADDRESS = {
 /** Telefone E.164 sem + (mesmo do WhatsApp) — schema LocalBusiness */
 export function telephoneE164(): string {
   return `+${WHATSAPP_NUMBER.replace(/\D/g, "")}`;
-}
-
-/** Rótulo legível do CRFa (não inventa número se null) */
-export function crfaLabel(): string {
-  return CRFA_NUMBER ? `CRFa ${CRFA_NUMBER}` : "CRFa —";
 }
 
 /**
