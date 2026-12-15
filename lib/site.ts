@@ -10,9 +10,9 @@ export const SITE_URL =
 export const WHATSAPP_NUMBER =
   process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "5567993112092";
 
-// Registro profissional da Stella (CRFa 5ª Região) — recebido em 2026-10-14.
-// Não exibido no site por decisão do Leonardo (2026-12-15): Sobre e rodapé não o usam.
-export const CRFA_NUMBER: string | null = "5-10320-6";
+// Registro profissional da Stella (CRFa 5ª Região). Tratado como confidencial
+// (decisão do Leonardo, 2026-12-15): não fica no repositório nem é exibido no site.
+export const CRFA_NUMBER: string | null = null;
 
 export const CITY = "São Gabriel do Oeste/MS";
 
