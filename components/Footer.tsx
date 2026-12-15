@@ -1,5 +1,5 @@
 import Pipa from "@/components/Pipa";
-import { CITY, CRFA_NUMBER, SITE_NAME } from "@/lib/site";
+import { CITY, SITE_NAME } from "@/lib/site";
 
 export default function Footer() {
   return (
@@ -16,8 +16,7 @@ export default function Footer() {
         </div>
 
         <p className="text-apoio font-semibold text-creme">
-          {CITY}
-          {CRFA_NUMBER ? ` · CRFa ${CRFA_NUMBER}` : ""} · Teleconsulta em todo o Brasil
+          {CITY} · Teleconsulta em todo o Brasil
         </p>
 
         <p className="medida-leitura text-apoio">
